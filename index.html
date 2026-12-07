@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="github">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0d1117" />
+    <script>
+      try {
+        if (localStorage.getItem("portfolio-theme") === "colorful") {
+          document.documentElement.dataset.theme = "colorful";
+          document.querySelector('meta[name="theme-color"]').content = "#fff9ef";
+        }
+      } catch {
+        // The default palette is available without storage.
+      }
+    </script>
+    <meta name="description" content="Swastik Jha, full-stack developer in Lucknow, India. Explore projects in web development, cloud infrastructure, and applied AI." />
+    <meta property="og:title" content="Swastik Jha — Full-Stack Developer" />
+    <meta property="og:description" content="Selected projects, system architecture, and an interactive developer keyboard." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <title>Swastik Jha — Full-Stack Developer</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

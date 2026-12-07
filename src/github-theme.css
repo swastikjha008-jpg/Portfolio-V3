@@ -1,0 +1,152 @@
+#top .ea-nav-cta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.theme-toggle {
+  display: inline-grid;
+  grid-template-columns: repeat(2, 28px);
+  place-items: center;
+  min-height: 38px;
+  padding: 3px;
+  border: 1px solid #b8a0d7;
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--muted);
+}
+
+.theme-option {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.theme-toggle[aria-checked="false"] .theme-option-colorful {
+  background: #eee0ff;
+  color: #432282;
+}
+
+.theme-toggle[aria-checked="true"] .theme-option-dark {
+  background: #234a34;
+  color: #aff5b4;
+}
+
+:root[data-theme="github"] {
+  color-scheme: dark;
+  background: #0d1117;
+  --color-background: #0d1117;
+  --color-foreground: #e6edf3;
+  --color-primary: #7ee787;
+  --background: #0d1117;
+  --panel: #161b22;
+  --ink: #e6edf3;
+  --muted: #a4aeb8;
+  --line: #303840;
+  --violet: #7ee787;
+  --violet-deep: #a2efad;
+  --teal: #82d9a0;
+  --coral: #3fb950;
+  --keyboard-selection: #7ee787;
+}
+
+[data-theme="github"] ::selection { background: #2a643c; color: #fff; }
+[data-theme="github"] .skip-link { color: #0d1117; }
+[data-theme="github"] #top.ea-hero {
+  background: radial-gradient(ellipse at 94% 10%, #17281f, transparent 55%), radial-gradient(ellipse at 53% 100%, #112a20, transparent 63%), #0d1117;
+}
+[data-theme="github"] #top .ea-canvas::before {
+  background: radial-gradient(ellipse at 61% 47%, #458052 0%, #284b39 31%, #132921 56%, transparent 72%);
+}
+[data-theme="github"] #top .ea-canvas::after {
+  background-image: linear-gradient(to right, #83d99528 1px, transparent 1px), linear-gradient(to bottom, #83d99528 1px, transparent 1px);
+}
+[data-theme="github"] #top .ea-nav-cta .ea-cta,
+[data-theme="github"] .theme-toggle { border-color: #45594e; }
+[data-theme="github"] #top .ea-socials { background: #0d1117d9; }
+[data-theme="github"] .hero-work-link,
+[data-theme="github"] .button-solid { background: #256f3b; border-color: #4dae61; color: #fff; }
+[data-theme="github"] .hero-work-link:hover,
+[data-theme="github"] .button-solid:hover { background: #2a7941; }
+[data-theme="github"] .hero-footer { border-color: #2d4937; background: #131f19; }
+[data-theme="github"] .section-label > span { background: #56d364; }
+[data-theme="github"] .deck-panel { background: radial-gradient(ellipse at 52% 44%, #244235, transparent 70%), linear-gradient(140deg, #172923, #10161b); }
+[data-theme="github"] .deck-panel::before { background-image: radial-gradient(#7ee78755 1px, transparent 1px); }
+[data-theme="github"] .deck-controls button { border-color: #4c6d58; background: #161f20; }
+[data-theme="github"] .deck-controls button:hover { color: #0d1117; background: #7ee787; }
+[data-theme="github"] .deck-panel .td-card { background: #151c1f; box-shadow: 0 0 0 1px #6d99816b, 0 13px 22px -10px #080d0a; }
+[data-theme="github"] .project-stack li { background: #1b2c22; border-color: #3b5d43; }
+[data-theme="github"] .keyboard-section { background: linear-gradient(125deg, #17221e, #10161a 58%); }
+[data-theme="github"] .keyboard-scroll { scrollbar-color: #568465 #151d1a; }
+[data-theme="github"] .technology-detail,
+[data-theme="github"] .sl-toggle { background: var(--panel); border-color: var(--line); }
+[data-theme="github"] .technology-code { background: #1f3227; border-color: #405f4a; box-shadow: 0 3px #233e2d; }
+[data-theme="github"] .sl-toggle__track { background: #293633; border-color: #4d6258; }
+[data-theme="github"] .sl-toggle__thumb { background: #a9c3b1; }
+[data-theme="github"] .sl-toggle[data-checked="true"] .sl-toggle__track { background: #256f3b; }
+[data-theme="github"] .sl-toggle[data-checked="true"] .sl-toggle__thumb { background: #e4f5e7; }
+[data-theme="github"] .about-section { background: #151e1b; }
+
+[data-theme="github"] [data-key-material] {
+  --key-top: #2e3938;
+  --key-bottom: #222d2c;
+  --key-side: #101915;
+  --key-text: #ecf4f1;
+  --key-hint: #a5b9b0;
+  --key-shine: #ffffff30;
+}
+[data-theme="github"] [data-key-material="frontend"],
+[data-theme="github"] [data-key-material="web3"] {
+  --key-top: #294638;
+  --key-bottom: #20392c;
+  --key-side: #13291d;
+  --key-text: #c0f3cb;
+}
+[data-theme="github"] [data-key-material="ai"],
+[data-theme="github"] [data-key-material="infrastructure"] {
+  --key-top: #395438;
+  --key-bottom: #2c432e;
+  --key-side: #192c1e;
+  --key-text: #d5efbf;
+}
+[data-theme="github"] [data-key-material][data-branded-key] {
+  --key-top: color-mix(in srgb, var(--key-brand-tint) 92%, #18232b);
+  --key-bottom: color-mix(in srgb, var(--key-brand-tint) 85%, #18232b);
+  --key-side: color-mix(in srgb, var(--key-brand-tint) 58%, #10171d);
+  --key-text: var(--key-brand-ink);
+  --key-hint: var(--key-brand-ink);
+}
+[data-theme="github"] .contact-section { background: #0f1716; }
+[data-theme="github"] .contact-panel {
+  --contact-text: #f0faf2;
+  background: radial-gradient(ellipse at 95% 0%, #295342, transparent 58%), linear-gradient(135deg, #172b25 13%, #203f30 86%);
+  box-shadow: inset 0 0 0 1px #4b6e58;
+}
+[data-theme="github"] .contact-panel .section-label { color: #b4e1c1; }
+[data-theme="github"] .contact-panel h2 span { color: #7ee787; }
+[data-theme="github"] .contact-email { background: #133020; color: #e5f5e8; border-color: #5b8b67; }
+[data-theme="github"] .contact-email:hover { background: #24492f; }
+[data-theme="github"] .contact-panel :focus-visible { outline-color: #aff5b4; }
+[data-theme="github"] .contact-card { background: #294638; color: #e4f4e9; }
+[data-theme="github"] .contact-github { background: #a2eaae; color: #102a1a; }
+[data-theme="github"] .contact-linkedin { background: #23423b; }
+
+[data-theme="github"] .startup { border-color: #4f7860; background: #14221c; color: #edf9ef; }
+[data-theme="github"] .startup::backdrop { background: radial-gradient(ellipse at 64% 48%, #183c2b, #0d1117 72%); }
+[data-theme="github"] .startup-board { background: radial-gradient(ellipse at center, #2e4b3e, #16291f 68%); border-color: #446b55; }
+[data-theme="github"] .startup-chip { color: #97caa7; }
+[data-theme="github"] .startup-bar > span,
+[data-theme="github"] .startup-bar button,
+[data-theme="github"] .startup-log { color: #e0f0e5; }
+[data-theme="github"] .startup-bar button { border-color: #5d876b; }
+[data-theme="github"] .startup-bar button:hover { background: #304f3d; }
+[data-theme="github"] .startup-console progress,
+[data-theme="github"] .startup-console progress::-webkit-progress-bar { background: #304c3a; }
+[data-theme="github"] .startup-console progress::-webkit-progress-value { background: linear-gradient(90deg, #3fb950, #a8efb5); }
+[data-theme="github"] .startup-console progress::-moz-progress-bar { background: linear-gradient(90deg, #3fb950, #a8efb5); }
+
+@media (max-width: 639px) {
+  [data-theme="github"] #top .ea-socials { background: none; }
+}
