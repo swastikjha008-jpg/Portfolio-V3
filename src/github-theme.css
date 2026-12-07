@@ -133,20 +133,6 @@
 [data-theme="github"] .contact-github { background: #a2eaae; color: #102a1a; }
 [data-theme="github"] .contact-linkedin { background: #23423b; }
 
-[data-theme="github"] .startup { border-color: #4f7860; background: #14221c; color: #edf9ef; }
-[data-theme="github"] .startup::backdrop { background: radial-gradient(ellipse at 64% 48%, #183c2b, #0d1117 72%); }
-[data-theme="github"] .startup-board { background: radial-gradient(ellipse at center, #2e4b3e, #16291f 68%); border-color: #446b55; }
-[data-theme="github"] .startup-chip { color: #97caa7; }
-[data-theme="github"] .startup-bar > span,
-[data-theme="github"] .startup-bar button,
-[data-theme="github"] .startup-log { color: #e0f0e5; }
-[data-theme="github"] .startup-bar button { border-color: #5d876b; }
-[data-theme="github"] .startup-bar button:hover { background: #304f3d; }
-[data-theme="github"] .startup-console progress,
-[data-theme="github"] .startup-console progress::-webkit-progress-bar { background: #304c3a; }
-[data-theme="github"] .startup-console progress::-webkit-progress-value { background: linear-gradient(90deg, #3fb950, #a8efb5); }
-[data-theme="github"] .startup-console progress::-moz-progress-bar { background: linear-gradient(90deg, #3fb950, #a8efb5); }
-
 @media (max-width: 639px) {
   [data-theme="github"] #top .ea-socials { background: none; }
 }
